@@ -30,3 +30,7 @@ MCP зарегистрирован в Codex как `ss14-gm-vanilla`. Устан
 Обычная ивентовая LocalAutomation остаётся отдельным режимом той же основной Vanilla-папки; порядок её запуска находится в `Tools/LocalAutomation/README.md`.
 
 Ивентовый API ИИ станции включён в [обычный клиент](../StationAiBridge/README.md) этой же сборки. Для него используется `bin/Content.Client`, а `bin/GmClient` предназначен для GM API и MCP.
+
+## Проверки
+
+Команды, результаты полного автоматического прогона и причины пропусков приведены в [TESTING.md](TESTING.md).
